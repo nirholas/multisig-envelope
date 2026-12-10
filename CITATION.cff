@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "multisig-envelope"
-abstract: "Estimate nested multisig signer and instruction overhead inside the larger envelope."
+abstract: "Static browser tool that wraps size-model lines (proofBytes, signatures, accounts, instructionBytes) in a SHA-256 hashed JSON envelope under a schemeStudy object with a fixed warning and a 4,096-byte Solana v1 meter. It sums nothing and verifies no proof."
 repository-code: "https://github.com/nirholas/multisig-envelope"
-url: "https://three.ws"
+url: "https://nirholas.github.io/multisig-envelope/"
 authors:
   - name: three.ws
     website: "https://three.ws"

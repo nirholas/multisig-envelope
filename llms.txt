@@ -1,17 +1,15 @@
 # multisig-envelope
 
-> Estimate nested multisig signer and instruction overhead inside the larger envelope.
+> Static browser tool that wraps size-model lines (proofBytes, signatures, accounts, instructionBytes) in a SHA-256 hashed JSON envelope under a schemeStudy object with a fixed warning and a 4,096-byte Solana v1 meter. It sums nothing and verifies no proof.
 
 multisig-envelope is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/multisig-envelope/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/multisig-envelope/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/multisig-envelope/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ multisig-envelope is an open-source repository by nirholas, part of the three.ws
 - [Source](https://github.com/nirholas/multisig-envelope)
 - [Issues](https://github.com/nirholas/multisig-envelope/issues)
 - [Discussions](https://github.com/nirholas/multisig-envelope/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/multisig-envelope/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

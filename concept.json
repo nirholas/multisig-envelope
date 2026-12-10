@@ -2,7 +2,7 @@
   "slug": "multisig-envelope",
   "name": "Multisig Envelope",
   "kind": "crypto",
-  "description": "Estimate nested multisig signer and instruction overhead inside the larger envelope.",
+  "description": "Static browser tool that wraps size-model lines (proofBytes, signatures, accounts, instructionBytes) in a SHA-256 hashed JSON envelope under a schemeStudy object with a fixed warning and a 4,096-byte Solana v1 meter. It sums nothing and verifies no proof.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

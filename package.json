@@ -1,6 +1,27 @@
 {
   "name": "multisig-envelope",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps size-model lines (proofBytes, signatures, accounts, instructionBytes) in a SHA-256 hashed JSON envelope under a schemeStudy object with a fixed warning and a 4,096-byte Solana v1 meter. It sums nothing and verifies no proof.",
+  "keywords": [
+    "solana",
+    "solana-transactions",
+    "transaction-v1",
+    "sha256",
+    "web-crypto",
+    "wallet-standard",
+    "static-site",
+    "browser-tool",
+    "json"
+  ],
+  "homepage": "https://nirholas.github.io/multisig-envelope/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/multisig-envelope.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/multisig-envelope/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Estimate nested multisig signer and instruction overhead inside the larger envelope.
+Wrap size-model lines (proof bytes, signatures, accounts, instruction bytes) in a hashed JSON envelope (a `schemeStudy` object plus a fixed warning) and show how it sizes against the 4,096-byte Solana transaction v1 limit. It sums nothing and verifies no proof.
 
 ## User flow
 
